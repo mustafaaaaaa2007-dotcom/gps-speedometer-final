@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "281809328796",
+    "project_id": "gpsspeedometerlayout",
+    "storage_bucket": "gpsspeedometerlayout.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:281809328796:android:9ec20f69214c2ef9f8eb59",
+        "android_client_info": {
+          "package_name": "com.example.gps_speedometerlayout"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVG9TFgsOGCL3e_3UvyoVqkMAyVInD-dE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
